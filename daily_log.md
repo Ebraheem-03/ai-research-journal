@@ -281,3 +281,4 @@
 - 2026-11-27: Set up RAGAS evaluation pipeline for faithfulness and context recall metrics — integrated with CI/CD for nightly runs
 - 2026-11-28: Implemented hybrid BM25 + dense retrieval with Reciprocal Rank Fusion (RRF) scoring — tested on a 50K document corpus
 - 2026-11-29: Built automated data flywheel pipeline: production logs → annotation → fine-tuning dataset → model update
+- 2026-11-30: Evaluated adversarial robustness of instruction-tuned models using automated jailbreak detection benchmarks
