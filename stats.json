@@ -1,7 +1,7 @@
 {
   "days_active": 278,
   "weeks_active": 42,
-  "months_active": 10,
+  "months_active": 11,
   "topics_covered": [
     "llm-architecture",
     "rag",
