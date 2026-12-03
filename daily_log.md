@@ -283,3 +283,4 @@
 - 2026-11-29: Built automated data flywheel pipeline: production logs → annotation → fine-tuning dataset → model update
 - 2026-11-30: Evaluated adversarial robustness of instruction-tuned models using automated jailbreak detection benchmarks
 - 2026-12-02: Evaluated prefix caching strategies for multi-turn chatbot deployments — measured cache hit rates under production traffic patterns
+- 2026-12-03: Implemented hybrid BM25 + dense retrieval with Reciprocal Rank Fusion (RRF) scoring — tested on a 50K document corpus
