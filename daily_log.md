@@ -285,3 +285,4 @@
 - 2026-12-02: Evaluated prefix caching strategies for multi-turn chatbot deployments — measured cache hit rates under production traffic patterns
 - 2026-12-03: Implemented hybrid BM25 + dense retrieval with Reciprocal Rank Fusion (RRF) scoring — tested on a 50K document corpus
 - 2026-12-04: Designed cost monitoring dashboard for multi-model inference pipeline — tracked per-request cost by model and endpoint
+- 2026-12-05: Implemented output filtering guardrails using Guardrails-AI library — configured validators for PII and toxicity detection
