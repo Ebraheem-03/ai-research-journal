@@ -287,3 +287,4 @@
 - 2026-12-04: Designed cost monitoring dashboard for multi-model inference pipeline — tracked per-request cost by model and endpoint
 - 2026-12-05: Implemented output filtering guardrails using Guardrails-AI library — configured validators for PII and toxicity detection
 - 2026-12-06: Studied ring attention mechanism for distributed long-context inference across multiple GPUs
+- 2026-12-07: Studied speculative decoding and its effect on TTFT (time-to-first-token) — evaluated draft model selection strategies for Llama 4 variants
