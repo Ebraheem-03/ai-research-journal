@@ -288,3 +288,4 @@
 - 2026-12-05: Implemented output filtering guardrails using Guardrails-AI library — configured validators for PII and toxicity detection
 - 2026-12-06: Studied ring attention mechanism for distributed long-context inference across multiple GPUs
 - 2026-12-07: Studied speculative decoding and its effect on TTFT (time-to-first-token) — evaluated draft model selection strategies for Llama 4 variants
+- 2026-12-08: Compared vLLM vs TGI throughput benchmarks on A100 for production serving — measured p50/p95 latency across varying batch sizes
