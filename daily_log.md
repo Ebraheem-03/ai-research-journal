@@ -290,3 +290,4 @@
 - 2026-12-07: Studied speculative decoding and its effect on TTFT (time-to-first-token) — evaluated draft model selection strategies for Llama 4 variants
 - 2026-12-08: Compared vLLM vs TGI throughput benchmarks on A100 for production serving — measured p50/p95 latency across varying batch sizes
 - 2026-12-09: Reviewed NIST AI RMF 1.0 controls for agentic AI deployment — mapped GOVERN and MAP functions to production checklist
+- 2026-12-11: Benchmarked GGUF vs AWQ quantization for edge deployment of Mistral-7B on consumer hardware
