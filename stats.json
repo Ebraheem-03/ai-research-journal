@@ -1,6 +1,6 @@
 {
   "days_active": 288,
-  "weeks_active": 43,
+  "weeks_active": 44,
   "months_active": 11,
   "topics_covered": [
     "llm-architecture",
@@ -32,7 +32,7 @@
     "Agentic AI",
     "LLMOps & Evaluation"
   ],
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "last_weekly_topic": "LLMOps & Evaluation",
   "current_week_index": 4
 }
