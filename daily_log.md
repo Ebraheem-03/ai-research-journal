@@ -293,3 +293,4 @@
 - 2026-12-11: Benchmarked GGUF vs AWQ quantization for edge deployment of Mistral-7B on consumer hardware
 - 2026-12-12: Set up structured logging and distributed tracing for a multi-service RAG pipeline using OpenTelemetry
 - 2026-12-13: Profiled memory usage patterns for Llama-4-Scout 109B across different quantization levels (FP16, INT8, INT4)
+- 2026-12-15: Studied contextual retrieval with document-level context prepending — measured impact on chunk relevance scores
