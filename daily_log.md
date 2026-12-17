@@ -295,3 +295,4 @@
 - 2026-12-13: Profiled memory usage patterns for Llama-4-Scout 109B across different quantization levels (FP16, INT8, INT4)
 - 2026-12-15: Studied contextual retrieval with document-level context prepending — measured impact on chunk relevance scores
 - 2026-12-16: Compared HNSW vs IVF-PQ index strategies for billion-scale vector search with latency constraints
+- 2026-12-17: Debugged token budget exhaustion in nested AutoGen agent conversation — implemented token counting middleware
