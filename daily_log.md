@@ -298,3 +298,4 @@
 - 2026-12-17: Debugged token budget exhaustion in nested AutoGen agent conversation — implemented token counting middleware
 - 2026-12-18: Investigated continuous batching optimizations in vLLM for heterogeneous request length distributions
 - 2026-12-19: Designed LangGraph state machine for a multi-turn document Q&A agent — modeled state transitions for retrieval and generation nodes
+- 2026-12-20: Set up RAGAS evaluation pipeline for faithfulness and context recall metrics — integrated with CI/CD for nightly runs
