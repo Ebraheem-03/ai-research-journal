@@ -299,3 +299,4 @@
 - 2026-12-18: Investigated continuous batching optimizations in vLLM for heterogeneous request length distributions
 - 2026-12-19: Designed LangGraph state machine for a multi-turn document Q&A agent — modeled state transitions for retrieval and generation nodes
 - 2026-12-20: Set up RAGAS evaluation pipeline for faithfulness and context recall metrics — integrated with CI/CD for nightly runs
+- 2026-12-21: Reviewed EU AI Act compliance requirements for high-risk AI systems — mapped to technical implementation controls
