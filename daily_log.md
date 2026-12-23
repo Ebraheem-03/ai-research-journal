@@ -301,3 +301,4 @@
 - 2026-12-20: Set up RAGAS evaluation pipeline for faithfulness and context recall metrics — integrated with CI/CD for nightly runs
 - 2026-12-21: Reviewed EU AI Act compliance requirements for high-risk AI systems — mapped to technical implementation controls
 - 2026-12-22: Tested hypothetical document embedding (HyDE) approach for improving zero-shot retrieval on domain-specific queries
+- 2026-12-23: Evaluated late chunking vs semantic chunking strategies for long-document RAG — tested with legal contract corpus
