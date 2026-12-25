@@ -1,5 +1,5 @@
 {
-  "days_active": 298,
+  "days_active": 299,
   "weeks_active": 45,
   "months_active": 11,
   "topics_covered": [
@@ -32,7 +32,7 @@
     "Agentic AI",
     "LLMOps & Evaluation"
   ],
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "last_weekly_topic": "LLMOps & Evaluation",
   "current_week_index": 4
 }
