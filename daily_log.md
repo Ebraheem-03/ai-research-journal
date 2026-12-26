@@ -304,3 +304,4 @@
 - 2026-12-23: Evaluated late chunking vs semantic chunking strategies for long-document RAG — tested with legal contract corpus
 - 2026-12-24: Implemented query decomposition pipeline for complex multi-hop RAG questions with intermediate retrieval steps
 - 2026-12-25: Benchmarked Pinecone serverless vs Milvus for 10M vector workload — compared query latency and recall@10 metrics
+- 2026-12-26: Implemented structured planning module using ReAct framework with self-reflection for complex task decomposition
